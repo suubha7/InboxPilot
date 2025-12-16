@@ -1,0 +1,18 @@
+[project]
+name = "inboxpilot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "boto3>=1.42.9",
+    "langchain>=1.2.0",
+    "langchain-aws>=1.1.0",
+    "langchain-classic>=1.0.0",
+    "langchain-community>=0.4.1",
+    "langchain-text-splitters>=1.1.0",
+    "langgraph>=1.0.5",
+    "pypdf>=6.4.2",
+    "python-dotenv>=1.2.1",
+    "sentence-transformers>=5.2.0",
+]
